@@ -143,7 +143,9 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">not_null</td>
   </tr>
  <table/>
+
 * quiz_id references quizzes
+
 ## Likes
 <table class="tg">
   <tr>
@@ -166,3 +168,4 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">not_null</td>
   </tr>
+<table/>
