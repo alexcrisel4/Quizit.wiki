@@ -144,3 +144,25 @@ Welcome to the Quizit wiki!
   </tr>
  <table/>
 * quiz_id references quizzes
+## Likes
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Column Name</b></th>
+    <th class="tg-yw4l"><b>Datatype</b></th>
+    <th class="tg-yw4l"><b>Details</b></th>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null, primary_key</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">user_id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">quiz_id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
