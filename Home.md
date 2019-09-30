@@ -98,6 +98,7 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">not_null</td>
   </tr>
 <table/>
+
 * user_id references users
 
 ## Questions
