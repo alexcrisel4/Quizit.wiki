@@ -147,6 +147,30 @@ Welcome to the Quizit wiki!
 
 * quiz_id references quizzes
 
+## Answers
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Column Name</b></th>
+    <th class="tg-yw4l"><b>Datatype</b></th>
+    <th class="tg-yw4l"><b>Details</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null, primary_key</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">body</td>
+    <td class="tg-yw4l">text</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+ <tr>
+    <td class="tg-yw4l">correct</td>
+    <td class="tg-yw4l">boolean</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+<table/>
+
 ## Likes
 <table class="tg">
   <tr>
