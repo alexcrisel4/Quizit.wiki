@@ -14,13 +14,13 @@
        2: {
          id: 2, 
          title: "Pawnee History, 
-       userId: 1
+       userId: 1,
     questionIds: [8,9,10,11,12,13,14]
           }
        4: { 
          id: 4, 
         title: "Previous Mouse Rat names", 
-     userId: 3
+     userId: 3,
     questionIds: [20,21,22,23,24,25,26]
         }
     } 
@@ -28,7 +28,7 @@
        2: {
          id: 2, 
        body: Who was the first Mayor of Pawnee?, 
-   time_allotted: 30,
+   time_allotted: 30
          }
    }
    answers: {
@@ -39,7 +39,7 @@
             }
          35 {
          id: 35, 
-       body: Eagleton 
+       body: Eagleton,
      correct: false
 
 }
