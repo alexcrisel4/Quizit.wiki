@@ -159,6 +159,11 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">not_null, primary_key</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">question_id</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
  <tr>
     <td class="tg-yw4l">body</td>
     <td class="tg-yw4l">text</td>
