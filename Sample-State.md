@@ -24,7 +24,26 @@
     questionIds: [20,21,22,23,24,25,26]
         }
     } 
-   questions {
+   questions: {
+       2: {
+         id: 2, 
+       body: Who was the first Mayor of Pawnee?, 
+   time_allotted: 30,
+         }
+   }
+   answers: {
+          24: {
+          id: 24, 
+        body: Nothing Rhymes With Orange, 
+     correct: true
+            }
+         35 {
+         id: 35, 
+       body: Eagleton 
+     correct: false
+
+}
+
    }
  errors: { 
       login: "incorrect username or password",  
