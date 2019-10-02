@@ -13,7 +13,7 @@
   quizzes: {
        2: {
          id: 2, 
-         title: "Pawnee History, 
+         title: "Pawnee History", 
        userId: 1,
     questionIds: [8,9,10,11,12,13,14]
           }
