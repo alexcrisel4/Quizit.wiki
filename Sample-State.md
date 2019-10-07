@@ -7,20 +7,25 @@
          id: 1,   
       email: "lknope@pawnee.gov", 
    username: "lknope", 
-   quizIds: [1,3,4,6,7]
+   authoredQuizIds: [1,3,4,6,7], 
+   likedQuizIds: [2,8,4],
+quizSubmissionIds: [2,7,3]
+
+   
+
        }
      }
   quizzes: {
        2: {
          id: 2, 
          title: "Pawnee History", 
-       userId: 1,
+       authorId: 1,
     questionIds: [8,9,10,11,12,13,14]
           }
        4: { 
          id: 4, 
         title: "Previous Mouse Rat names", 
-     userId: 3,
+     authorId: 3,
     questionIds: [20,21,22,23,24,25,26]
         }
     } 
