@@ -31,8 +31,17 @@ quizSubmissionIds: [2,7,3]
          id: 2, 
        body: Who was the first Mayor of Pawnee?, 
    time_allotted: 30
+     
          }
    }
+   quizSubmissions: {
+        1: {
+          id: 1, 
+        user_id: 3, 
+     quiz_id: 2, 
+    questionResponseIds: [2, 5, 7, 8]
+        }
+    }
    answers: {
           24: {
           id: 24, 
