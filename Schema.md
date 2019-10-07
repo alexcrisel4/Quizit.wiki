@@ -68,7 +68,7 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">not_null, primary_key</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">user_id</td>
+    <td class="tg-yw4l">author_id</td>
     <td class="tg-yw4l">integer</td>
     <td class="tg-yw4l">not_null, indexed, unique</td>
   </tr>
