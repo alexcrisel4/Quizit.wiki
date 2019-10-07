@@ -10,10 +10,7 @@
    authoredQuizIds: [1,3,4,6,7], 
    likedQuizIds: [2,8,4],
 quizSubmissionIds: [2,7,3]
-
-   
-
-       }
+      }
      }
   quizzes: {
        2: {
