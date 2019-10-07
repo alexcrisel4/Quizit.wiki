@@ -99,7 +99,7 @@ Welcome to the Quizit wiki!
   </tr>
 <table/>
 
-* user_id references users
+* author_id references users
 
 ## Questions
 <table class="tg">
