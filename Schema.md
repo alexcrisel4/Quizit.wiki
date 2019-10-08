@@ -143,38 +143,39 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">string</td>
     <td class="tg-yw4l">not_null</td>
   </tr>
+<tr>
+    <td class="tg-yw4l">answer_1</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">answer_2</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">not_null</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">answer_3</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">optional</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">answer_4</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">optional</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">answer_5</td>
+    <td class="tg-yw4l">string</td>
+    <td class="tg-yw4l">optional</td>
+  </tr>
+<tr>
+    <td class="tg-yw4l">correct_answer</td>
+    <td class="tg-yw4l">integer</td>
+    <td class="tg-yw4l">optional</td>
+  </tr>
  <table/>
 
 * quiz_id references quizzes
-
-## Answers
-<table class="tg">
-  <tr>
-    <th class="tg-yw4l"><b>Column Name</b></th>
-    <th class="tg-yw4l"><b>Datatype</b></th>
-    <th class="tg-yw4l"><b>Details</b></th>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">id</td>
-    <td class="tg-yw4l">integer</td>
-    <td class="tg-yw4l">not_null, primary_key</td>
-  </tr>
-<tr>
-    <td class="tg-yw4l">question_id</td>
-    <td class="tg-yw4l">integer</td>
-    <td class="tg-yw4l">not_null</td>
-  </tr>
- <tr>
-    <td class="tg-yw4l">body</td>
-    <td class="tg-yw4l">text</td>
-    <td class="tg-yw4l">not_null</td>
-  </tr>
- <tr>
-    <td class="tg-yw4l">correct</td>
-    <td class="tg-yw4l">boolean</td>
-    <td class="tg-yw4l">not_null</td>
-  </tr>
-<table/>
 
 ## Likes
 <table class="tg">
