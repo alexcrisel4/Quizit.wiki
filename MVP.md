@@ -7,7 +7,7 @@
 ## 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't access post progress without logging in
+* Users can't create quizzes without logging in
 
 ## 3.  Users
 * Users are teachers, students or parents
