@@ -29,7 +29,7 @@ quizSubmissionIds: [2,7,3]
    questions: {
        2: {
          id: 2, 
-       body: Who was the first Mayor of Pawnee?, 
+       body: "Who was the first Mayor of Pawnee?", 
    time_allotted: 30
      
          }
@@ -42,20 +42,7 @@ quizSubmissionIds: [2,7,3]
     questionResponseIds: [2, 5, 7, 8]
         }
     }
-   answers: {
-          24: {
-          id: 24, 
-        body: Nothing Rhymes With Orange, 
-     correct: true
-            }
-         35: {
-         id: 35, 
-       body: Eagleton,
-     correct: false
-
-}
-
-   }
+  
  errors: { 
       login: "incorrect username or password",  
       forms: "Please fill in all required fields"
