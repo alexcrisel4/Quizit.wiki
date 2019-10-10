@@ -83,11 +83,6 @@ Welcome to the Quizit wiki!
     <td class="tg-yw4l">optional</td>
   </tr>
  <tr>
-    <td class="tg-yw4l">image_url</td>
-    <td class="tg-yw4l">string</td>
-    <td class="tg-yw4l">optional</td>
-  </tr>
- <tr>
     <td class="tg-yw4l">grade</td>
     <td class="tg-yw4l">string</td>
     <td class="tg-yw4l">optional</td>
